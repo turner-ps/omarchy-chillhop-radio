@@ -2,6 +2,8 @@
 
 An Omarchy bar plugin for playing the Chillhop YouTube live radio stream.
 
+![Chillhop Radio plugin preview](preview.png)
+
 The plugin controls audio playback through `mpv` and keeps the UI intentionally small: play, pause, and a shortcut to open the stream on YouTube.
 
 ## Install
