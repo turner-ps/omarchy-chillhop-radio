@@ -10,8 +10,9 @@ Panel {
     moduleName: "turner-ps.chillhop"
     ipcTarget: "turner-ps.chillhop"
 
-    readonly property string controlPath: Quickshell.env("HOME") + "/.config/omarchy/plugins/steventurner.chillhop/chillhop-control"
-    readonly property string iconPath: Quickshell.env("HOME") + "/.config/omarchy/plugins/steventurner.chillhop/assets/chillhop-bar.png"
+    readonly property string pluginPath: Quickshell.env("HOME") + "/.config/omarchy/plugins/" + root.moduleName
+    readonly property string controlPath: pluginPath + "/chillhop-control"
+    readonly property string iconPath: pluginPath + "/assets/chillhop-bar.png"
 
     property bool streamRunning: false
     property bool streamPaused: false
