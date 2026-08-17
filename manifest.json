@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "turner-ps.chillhop",
+  "name": "Chillhop Radio",
+  "version": "1.0.0",
+  "author": "turner-ps",
+  "license": "MIT",
+  "description": "Play and pause the Chillhop YouTube live audio feed from the bar",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Chillhop Radio",
+    "description": "Play and pause the Chillhop live feed",
+    "category": "Media",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
