@@ -1,6 +1,6 @@
 # Chillhop Radio
 
-An Omarchy bar plugin for playing the Chillhop YouTube live radio stream.
+For everyone who loves that cool little raccoon guy: An Omarchy bar plugin tuning into the Chillhop YouTube live radio stream.
 
 ![Chillhop Radio plugin preview](preview.png)
 
